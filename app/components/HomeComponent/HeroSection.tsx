@@ -21,15 +21,19 @@ const slides = [
   {
     title: (
       <>
-        Helping African <br />
-        Organizations <br />
-        Transform With AI
+        Turning Ideas, Talent and <br />
+        Technology Into <br />
+        Practical Outcomes.
       </>
     ),
     description: (
       <>
-        We combine AI strategy, workforce development, technology implementation, venture building, and ecosystem programs
-        to help organizations prepare for the future.
+        Fransunisoft helps businesses, organisations and builders across Africa
+        move from ideas and AI experimentation to practical implementation. AI
+        strategy is where many organisations begin. Workforce development,
+        technology implementation, venture building and ecosystem programmes are
+        how we carry the work through to products, capabilities and
+        infrastructure that last.
       </>
     ),
     image: sliderOne,
@@ -37,16 +41,19 @@ const slides = [
   {
     title: (
       <>
-        Helping African <br />
-        Organizations <br />
-        Transform With AI
+        Turning Ideas, Talent and <br />
+        Technology Into <br />
+        Practical Outcomes.
       </>
     ),
     description: (
       <>
-        We combine AI strategy, workforce development, technology
-        implementation, venture building, and ecosystem programs
-        to help organizations prepare for the future.
+        Fransunisoft helps businesses, organisations and builders across Africa
+        move from ideas and AI experimentation to practical implementation. AI
+        strategy is where many organisations begin. Workforce development,
+        technology implementation, venture building and ecosystem programmes are
+        how we carry the work through to products, capabilities and
+        infrastructure that last.
       </>
     ),
     image: sliderTwo,
@@ -54,16 +61,19 @@ const slides = [
   {
     title: (
       <>
-        Helping African <br />
-        Organizations <br />
-        Transform With AI
+        Turning Ideas, Talent and <br />
+        Technology Into <br />
+        Practical Outcomes.
       </>
     ),
     description: (
       <>
-        We combine AI strategy, workforce development, technology
-        implementation, venture building, and ecosystem programs
-        to help organizations prepare for the future.
+        Fransunisoft helps businesses, organisations and builders across Africa
+        move from ideas and AI experimentation to practical implementation. AI
+        strategy is where many organisations begin. Workforce development,
+        technology implementation, venture building and ecosystem programmes are
+        how we carry the work through to products, capabilities and
+        infrastructure that last.
       </>
     ),
     image: sliderThree,
@@ -111,6 +121,9 @@ export default function HeroSection() {
               <div className="relative z-10 flex h-full items-center section-layout">
                 <div className="">
                   <div className="max-w-2xl text-white">
+                    <p className="mb-3 text-xs font-semibold uppercase tracking-[0.14em] text-accent-400 sm:text-sm">
+                      Africa&apos;s venture, talent and technology company
+                    </p>
                     <h1 className=" font-bold leading-tight ">
                       {slide.title}
                     </h1>
@@ -126,7 +139,7 @@ export default function HeroSection() {
                           className="flex items-center gap-2"
                           size="lg"
                         >
-                          Book an AI Session
+                          Book an AI Strategy Session
                           <ArrowRight size={18} aria-hidden="true" />
                         </Button>
                       </Link>
@@ -137,7 +150,7 @@ export default function HeroSection() {
                           className="flex items-center gap-2"
                           size="lg"
                         >
-                          Explore Ecosystem
+                          Explore What We Do
                           <ArrowRight size={18} aria-hidden="true" />
                         </Button>
                       </Link>

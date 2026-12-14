@@ -23,10 +23,17 @@ const mobileTitles = [
   "Healthcare & Life Sciences",
   "SMEs & Growing Businesses",
   "Startups & Founders",
-  "Development Organizations & NGOs",
+  "Development Organisations & NGOs",
 ];
-const mobileDescription =
-  "AI-driven public service delivery, digital transformation, and workforce upskilling for ministries, agencies, and state governments";
+const mobileDescriptions = [
+  "AI readiness, digital transformation planning, workforce development and technology solutions that support public service priorities.",
+  "AI adoption planning, workflow improvement, data capabilities and technology solutions designed around operational and customer needs.",
+  "AI literacy, workforce development, digital learning solutions and technology projects that support teaching, research and institutional operations.",
+  "Digital solutions, workflow improvement and responsible exploration of AI use cases, subject to clinical, data protection and regulatory requirements.",
+  "Practical AI adoption, process automation, digital tools and technology support suited to business priorities and available resources.",
+  "Product development, MVP support and build partnerships for founders who need technical and execution capacity.",
+  "AI and digital capacity building, programme technology, innovation challenges and solutions that support development objectives.",
+];
 
 export default function Sector() {
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
@@ -41,10 +48,8 @@ export default function Sector() {
       partnersh3: "Government & Public Sector",
       details: (
         <>
-          AI-driven public service delivery, digital <br />
-          transformation, and workforce upskilling <br />
-          for ministries, agencies, and state <br />
-          governments
+          AI readiness, digital transformation planning, workforce development
+          and technology solutions that support public service priorities.
         </>
       ),
       optionalImage: govt,
@@ -54,10 +59,8 @@ export default function Sector() {
       partnersh3: "Financial Services",
       details: (
         <>
-          AI-driven public service delivery, digital <br />
-          transformation, and workforce upskilling <br />
-          for ministries, agencies, and state <br />
-          governments
+          AI adoption planning, workflow improvement, data capabilities and
+          technology solutions designed around operational and customer needs.
         </>
       ),
       optionalImage: govt,
@@ -67,10 +70,9 @@ export default function Sector() {
       partnersh3: "Education & Academia",
       details: (
         <>
-          AI-driven public service delivery, digital <br />
-          transformation, and workforce upskilling <br />
-          for ministries, agencies, and state <br />
-          governments
+          AI literacy, workforce development, digital learning solutions and
+          technology projects that support teaching, research and institutional
+          operations.
         </>
       ),
       optionalImage: govt,
@@ -80,49 +82,43 @@ export default function Sector() {
       partnersh3: "Healthcare & Life Sciences",
       details: (
         <>
-          AI-driven public service delivery, digital <br />
-          transformation, and workforce upskilling <br />
-          for ministries, agencies, and state <br />
-          governments
+          Digital solutions, workflow improvement and responsible exploration of
+          AI use cases, subject to clinical, data protection and regulatory
+          requirements.
         </>
       ),
       optionalImage: govt,
     },
     {
       imgSrc: finacial,
-      partnersh3: "SME & Growing Businesses",
+      partnersh3: "SMEs & Growing Businesses",
       details: (
         <>
-          AI-driven public service delivery, digital <br />
-          transformation, and workforce upskilling <br />
-          for ministries, agencies, and state <br />
-          governments
+          Practical AI adoption, process automation, digital tools and
+          technology support suited to business priorities and available
+          resources.
         </>
       ),
       optionalImage: govt,
     },
     {
       imgSrc: finacial,
-      partnersh3: "Startup & Founders",
+      partnersh3: "Startups & Founders",
       details: (
         <>
-          AI-driven public service delivery, digital <br />
-          transformation, and workforce upskilling <br />
-          for ministries, agencies, and state <br />
-          governments
+          Product development, MVP support, venture building and technology
+          partnerships for founders and early stage ventures.
         </>
       ),
       optionalImage: govt,
     },
     {
       imgSrc: finacial,
-      partnersh3: "Development Organizations & NGOs",
+      partnersh3: "Development Organisations & NGOs",
       details: (
         <>
-          AI-driven public service delivery, digital <br />
-          transformation, and workforce upskilling <br />
-          for ministries, agencies, and state <br />
-          governments
+          AI and digital capacity building, programme technology, innovation
+          challenges and solutions that support development objectives.
         </>
       ),
       optionalImage: govt,
@@ -132,10 +128,8 @@ export default function Sector() {
       partnersh3: "Financial Services",
       details: (
         <>
-          AI-driven public service delivery, digital <br />
-          transformation, and workforce upskilling <br />
-          for ministries, agencies, and state <br />
-          governments
+          AI adoption planning, workflow improvement, data capabilities and
+          technology solutions designed around operational and customer needs.
         </>
       ),
       optionalImage: govt,
@@ -178,9 +172,7 @@ export default function Sector() {
               <article className="home-sector-mobile-card" data-sector={index}>
                 <Image src={mobileIcons[index]} alt="" />
                 <h3>{mobileTitles[index]}</h3>
-                <p>{index === 5
-                  ? "AI-first product development, build-for-equity partnerships, and venture studio support for founders who need execution capacity, not just advice."
-                  : mobileDescription}</p>
+                <p>{mobileDescriptions[index]}</p>
               </article>
             )}
             {index === 8 && (

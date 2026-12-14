@@ -1,31 +1,31 @@
 export default function ChallengeCard() {
   const challenges = [
     {
-      title: "Global AI adoption is accelerating.",
+      title: "AI adoption needs a clear strategy.",
       description:
-        "Organizations deploying AI are reporting 20–40% efficiency gains across operations. The competitive gap between AI-enabled and AI-dormant organizations is widening every year.",
+        "Without clear priorities, organisations can spend time and money experimenting with AI tools without knowing which business problems they are solving or how success will be measured.",
       bg: "bg-[#e1e6eb]",
       titleColor: "text-black",
     },
     {
-      title: "Most African organizations lack AI readiness.",
+      title: "Skills must keep pace with technology.",
       description:
-        "Fewer than 15% of organizations across Nigeria and sub-Saharan Africa have a structured AI adoption strategy. The majority are operating without the infrastructure, workforce, or strategic clarity to begin.",
+        "Teams need the knowledge and confidence to use AI responsibly, identify useful applications and work effectively with new tools. Workforce development is an essential part of adoption.",
       bg: "bg-secondary-800",
        titleColor: "text-white",
     },
     {
-      title: "The talent shortage is severe.",
+      title: "Ideas need implementation capacity.",
       description:
-        "Organizations deploying AI are reporting 20–40% efficiency gains across operations. The competitive gap between AI-enabled and AI-dormant organizations is widening every year.",
+        "Moving from an AI use case to a working solution requires the right technical skills, data, systems and delivery support. Many organisations need help connecting these pieces.",
       bg: "bg-primary-500",
        titleColor: "text-white",
      
     },
     {
-      title: "Implementation is where transformation stalls.",
+      title: "Innovation must lead to practical outcomes.",
       description:
-        "Strategy without execution produces nothing. Most organizations that invest in AI planning never reach deployment—they lack the implementation partners and internal capability to cross the gap.",
+        "Pilots and experiments only create value when they address a real need and have a path to adoption. Organisations need to test, learn, improve and scale solutions that work.",
       bg: "bg-accent-400",
        titleColor: "text-black",
     },

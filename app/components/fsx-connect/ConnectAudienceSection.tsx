@@ -42,13 +42,13 @@ export default function ConnectAudienceSection() {
       <div className="section-layout">
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="text-2xl font-semibold text-white lg:text-5xl">
-            Who fsx connect is for
+            Who FSX Connect Is For
           </h2>
           <p className="mt-3 text-xs leading-5 text-white/75 lg:mt-5 lg:text-base lg:leading-7">
-            FSX Connect bringing together senior mentors, strategic advisors,
-            institutional partners, and investors to{" "}
+            FSX Connect creates opportunities for experienced professionals,
+            institutions and investors to contribute{" "}
             <strong className="font-semibold text-white">
-              support transformation across the FSX ecosystem.
+              knowledge, partnerships and support across the Fransunisoft ecosystem.
             </strong>
           </p>
         </div>

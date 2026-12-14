@@ -43,14 +43,14 @@ export default function WorkWith() {
       <div className="section-layout">
         <div className="flex items-center gap-4">
           <p className="font-body whitespace-nowrap text-primary-500">
-            02-WHO WE WORK WITH
+            02: WHO WE WORK WITH
           </p>
 
           <hr className="h-px flex-1 border-0 bg-neutral-border" />
         </div>
         <h2>
-          We work with founders &<br />
-          Organization of all Stages
+          We Work With Founders and <br />
+          Organisations at Every Stage
         </h2>
       </div>
 
@@ -64,17 +64,17 @@ export default function WorkWith() {
         >
           <div className="flex w-max gap-8">
             <div className="w-72 shrink-0 sm:w-80">
-              <EachLab image={ideaStage} title="Idea-Stage Founder" />
+              <EachLab image={ideaStage} title="Idea Stage Founder" />
             </div>
 
             <div className="w-72 shrink-0 sm:w-80">
-              <EachLab image={preseed} title="Pre-Seed & Seed Startups" />
+              <EachLab image={preseed} title="Pre Seed & Seed Startups" />
             </div>
 
             <div className="w-72 shrink-0 sm:w-80">
               <EachLab
                 image={organization}
-                title="Organizations Launching New Digital Products"
+                title="Organisations Launching New Digital Products"
               />
             </div>
 

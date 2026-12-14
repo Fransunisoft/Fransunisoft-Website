@@ -15,7 +15,7 @@ export default function ConsultingPage() {
             Advisory.<span className="text-primary font-bold!  text-3xl! sm:text-5xl!">Measurable Outcomes.</span>
           </>
         }
-        description="FSX Consulting helps organizations define where AI fits, build practical adoption roadmaps, govern digital transformation, and execute strategy with the rigour of a world-class advisory firm - built for the African context."
+        description="FSX Consulting helps organisations understand where AI can add value, assess their readiness and develop practical adoption roadmaps. We support transformation planning, governance and implementation oversight, with recommendations shaped by each organisation's context."
         image={{
           src: "/consulting-hero.webp",
           alt: "FSX Consulting AI strategy advisory meeting",

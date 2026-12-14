@@ -26,28 +26,28 @@ export default function CoreValueMenu() {
       detailsH3: "Innovation",
       imgDiff: cv1,
       details:
-        "We design bold, Africa-first solutions to real organizational problems. We do not copy global models — we build what the African context requires.",
+        "We design bold solutions for Africa’s real organisational problems. We do not copy global models, we build what the African context requires.",
     },
     {
-      menuTitle: "Executive Excellence",
-      detailsH3: "Executive Excellence",
+      menuTitle: "Execution Excellence",
+      detailsH3: "Execution Excellence",
       imgDiff: cv2,
       details:
-        "We value results over plans, outcomes over outputs, and delivery over discussion. Execution is not a department — it is our culture.",
+        "We focus on turning plans into useful outcomes, with clear responsibilities, practical delivery and continuous improvement.",
     },
     {
       menuTitle: "Collaboration",
       detailsH3: "Collaboration",
       imgDiff: cv5,
       details:
-        "We work with people and organizations to create meaningful solutions that deliver real impact.",
+        "We work with people and organisations, combining different skills and perspectives to solve problems and create value.",
     },
     {
       menuTitle: "Impact",
       detailsH3: "Impact",
       imgDiff: cv4,
       details:
-        "We focus on creating solutions that produce measurable and lasting value.",
+        "We aim to deliver solutions that address real needs and create lasting value. We use evidence to understand and communicate the results of our work.",
     },
     {
       menuTitle: "Integrity",
@@ -61,21 +61,14 @@ export default function CoreValueMenu() {
       detailsH3: "Growth",
       imgDiff: cv6,
       details:
-        "We continuously learn, adapt, and improve to create better outcomes for the people and organizations we serve.",
+        "We continuously learn, adapt, and improve to create better outcomes for the people and organisations we serve.",
     },
   ];
 
   // Keeps track of which menu item is selected
   const [selectedIndex, setSelectedIndex] = useState(0);
   const [openMobileIndex, setOpenMobileIndex] = useState<number | null>(0);
-  const mobileValues = [
-    CoreValueProp[0],
-    { ...CoreValueProp[1], menuTitle: "Execution Excellence", detailsH3: "Execution Excellence" },
-    CoreValueProp[4],
-    { ...CoreValueProp[3], menuTitle: "Shared Ownership", detailsH3: "Shared Ownership" },
-    { ...CoreValueProp[2], menuTitle: "Community", detailsH3: "Community" },
-    CoreValueProp[5],
-  ];
+  const mobileValues = CoreValueProp;
 
   // Get the currently selected item
   const selectedValue = CoreValueProp[selectedIndex];

@@ -1,28 +1,30 @@
+import Link from "next/link";
+
 export default function StatsCards() {
   const stats = [
     {
       number: "5",
-      title: "Products Built",
+      title: "Working MVPs Built",
       description:
-        "Across healthcare, safety, property management, hospital management, and skill exchange.",
+        "Health Pointer (Smart Healthcare Assistant), Community Safety App, Prop Mate (Property Management System), Hospital Management System and Skill Exchange Platform. All five are live MVPs.",
     },
     {
-      number: "150,000+",
-      title: "Youths Reached",
+      number: "125,000+",
+      title: "3MTT Fellows",
       description:
-        "Through programs, community initiatives, and ecosystem engagement led by FSX.",
+        "Reached through the 3 Million Technical Talent (3MTT) Nigeria programme in Lagos State, where the founder serves as State Program Manager.",
     },
     {
-      number: "6",
-      title: "Institutional Engagements",
+      number: "Ecosystem Engagements",
+      title: "Programmes and community initiatives",
       description:
-        "Partnered with 3MTT, DBN, GDG, Andela, and other leading organizations across the ecosystem.",
+        "Experience includes 3MTT Nigeria, Google Africa Developer Scholarship with Andela, Google Developer Groups Ajah, Google Developer Student Clubs and the Twitter Developer Community.",
     },
     {
       number: "1",
-      title: "Pilot Cohort Completed",
+      title: "RootBuilders Pilot Cohort",
       description:
-        "RootBuilders Cohort 1 – 12 weeks, real problems, real teams, real products.",
+        "More than 300 builders joined; 100 completed the three-month virtual building phase following three months of foundational learning for 3MTT Lagos Cohorts 1 and 2.",
     },
   ];
 
@@ -53,15 +55,15 @@ export default function StatsCards() {
       `}</style>
       <div className="flex items-center gap-4 mb-5">
         <p className="font-body whitespace-nowrap text-primary-500">
-          04 - OUR TRACK RECORD
+          04: OUR TRACK RECORD
         </p>
 
         <hr className="h-px flex-1 border-0 bg-neutral-border" />
       </div>
       <div className="home-stats-heading mb-10 lg:mb-6">
         <h2 className="text-left w-70 sm:w-full">
-          <span className="home-stats-desktop-heading">Execution Is What We Do.<br />Here Is Evidence.</span>
-          <span className="home-stats-mobile-heading">Execution Is What We Do.<br />Here Is Evidence.</span>
+          <span className="home-stats-desktop-heading">We Focus on Execution.<br />Here Is What We Have Built.</span>
+          <span className="home-stats-mobile-heading">We Focus on Execution.<br />Here Is What We Have Built.</span>
         </h2>
       </div>
       <div className="home-stats-list flex flex-col items-stretch rounded-2xl border border-neutral-200 bg-white lg:flex-row">
@@ -103,6 +105,14 @@ export default function StatsCards() {
             </div>
           );
         })}
+      </div>
+      <div className="mt-8 text-center lg:text-right">
+        <Link
+          href="/about#milestones"
+          className="inline-flex items-center gap-2 font-heading text-sm font-semibold text-primary-500 transition hover:text-accent-500 lg:text-base"
+        >
+          See our milestones &rarr;
+        </Link>
       </div>
     </section>
   );

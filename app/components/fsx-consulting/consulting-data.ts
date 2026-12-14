@@ -20,7 +20,7 @@ export const consultingServices: ConsultingService[] = [
     label: "Assessment",
     title: "AI Readiness Assessment",
     description:
-      "We evaluate your organization's current AI maturity - people, processes, data, and technology - and produce a clear readiness report with prioritised recommendations.",
+      "We review your organisation's people, processes, data and technology to identify strengths, gaps and priority actions. The assessment provides a practical view of what needs to be in place before AI adoption.",
     image: {
       src: "/consulting-ai-readiness.webp",
       alt: "AI readiness assessment workshop with scorecard dashboard",
@@ -29,9 +29,9 @@ export const consultingServices: ConsultingService[] = [
   {
     id: "strategy-roadmap",
     label: "Strategy & Roadmap",
-    title: "AI Strategy & Roadmap Development",
+    title: "AI Strategy & Roadmap",
     description:
-      "We define your AI vision and build a phased adoption roadmap that connects AI investment to real business outcomes across your specific industry and context.",
+      "We help define your AI priorities and develop a phased roadmap that connects potential use cases with organisational goals, available resources and measurable outcomes.",
     image: {
       src: "/consulting-strategy-roadmap.webp",
       alt: "AI strategy roadmap presentation in a boardroom",
@@ -42,7 +42,7 @@ export const consultingServices: ConsultingService[] = [
     label: "Advisory",
     title: "Digital Transformation Advisory",
     description:
-      "We provide senior-level advisory on enterprise digital transformation - from governance design to change management, operating model redesign, and innovation program structure.",
+      "We advise on the organisational changes that support digital transformation, including governance, change management, operating models and programme design.",
     image: {
       src: "/consulting-advisory.webp",
       alt: "Digital transformation advisory session with AI governance framework",
@@ -51,9 +51,9 @@ export const consultingServices: ConsultingService[] = [
   {
     id: "program-design",
     label: "Program Design",
-    title: "Innovation Program Design",
+    title: "Innovation Programme Design",
     description:
-      "We design structured innovation programs for organisations and government agencies - including challenge frameworks, problem sourcing, talent deployment, and delivery oversight.",
+      "We help develop challenge frameworks, source relevant problems, structure participation and plan delivery for innovation programmes.",
     image: {
       src: "/consulting-program-design.webp",
       alt: "Innovation program design workshop with AI capability board",
@@ -64,7 +64,7 @@ export const consultingServices: ConsultingService[] = [
     label: "Oversight",
     title: "Execution Oversight",
     description:
-      "We oversee the delivery of technology and AI initiatives - providing programme management, vendor governance, and outcome accountability for major transformation projects.",
+      "Where engaged, we support programme coordination, delivery tracking, vendor engagement and accountability against agreed milestones and outcomes.",
     image: {
       src: "/consulting-execution-oversight.webp",
       alt: "Execution oversight dashboard presentation",
@@ -75,16 +75,19 @@ export const consultingServices: ConsultingService[] = [
 export const workWithAudiences = [
   "Financial Institutions",
   "Health & Education Institutions",
-  "Enterprise Organizations",
+  "Enterprise Organisations",
   "Government Agencies",
-  "Founders & Early-Stage Startups",
+  "Founders & Early Stage Startups",
   "Innovation Programs",
 ];
 
 export const serviceTypeOptions = [
   "AI Readiness Assessment",
   "AI Strategy & Roadmap",
-  "Digital Transformation Advisory",
-  "Innovation Program Design",
-  "Execution Oversight",
+  "AI Workforce Development",
+  "AI Solution Development",
+  "Technology Implementation",
+  "Venture Building",
+  "Innovation Programme Design",
+  "Partnership Enquiry",
 ];

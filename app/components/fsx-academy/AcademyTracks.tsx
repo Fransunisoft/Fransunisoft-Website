@@ -12,7 +12,7 @@ export default function AcademyTracks() {
     <section className="section-layout bg-background">
       <div className="flex items-center gap-4 mb-3">
           <p className="text-xs whitespace-nowrap uppercase text-primary-600">
-            02-our track
+            02: OUR TRACKS
           </p>
           <div className="h-px flex-1 bg-neutral-card-border" />
         </div>

@@ -17,12 +17,12 @@ import map from "@/public/Dotted World Map.png";
 import Image from "next/image";
 
 const ecosystemLinks = [
-  { name: "FSX Consulting - AI Strategy & Advisory", href: "/consulting" },
-  { name: "FSX Academy - AI Workforce Development", href: "/academy" },
-  { name: "FSX Labs - AI Products & Venture Studio", href: "/labs" },
-  { name: "FSX Tech - Implementation & Infrastructure", href: "/tech" },
-  { name: "FSX Events - Innovation Programs", href: "/events" },
-  { name: "FSX Connect - Network & Partnerships", href: "/connect" },
+  { name: "FSX Consulting, AI Strategy & Advisory", href: "/consulting" },
+  { name: "FSX Academy, AI Workforce Development", href: "/academy" },
+  { name: "FSX Labs, AI Products & Venture Studio", href: "/labs" },
+  { name: "FSX Tech, Implementation & Infrastructure", href: "/tech" },
+  { name: "FSX Events, Innovation Programs", href: "/events" },
+  { name: "FSX Connect, Network & Partnerships", href: "/connect" },
 ];
 
 const quickLinks = [
@@ -97,12 +97,14 @@ export default function Footer() {
             <Logo />
 
             <p className="max-w-sm text-xs leading-5 text-white/80 lg:text-sm lg:leading-7">
-              Fransunisoft — AI Transformation, Talent & Technology for Africa.
+              Fransunisoft | Ventures, Talent &amp; Technology for Africa.
             </p>
 
             <p className="max-w-sm text-xs leading-5 text-white/80 lg:text-sm lg:leading-7">
-              We help organizations adopt AI, build future-ready talent, and
-              implement technology solutions that drive lasting growth.
+              We build ventures, develop talent and implement technology
+              solutions, including AI, that help African businesses and
+              organisations turn ideas into working solutions and support
+              sustainable growth.
             </p>
 
             <div className="flex flex-wrap gap-2 lg:gap-3">
@@ -209,9 +211,9 @@ export default function Footer() {
             <h5 className="mb-3 text-base font-semibold text-secondary-300 lg:mb-6 lg:text-2xl">Newsletter</h5>
 
             <p className="mb-4 text-xs leading-5 text-white/80 lg:mb-6 lg:text-sm lg:leading-7">
-              Stay ahead of AI adoption in Africa. Subscribe to FSX Insights —
-              our newsletter on AI, innovation, and technology for African
-              organizations.
+              Get practical insights on AI adoption, talent development, venture
+              building and technology innovation for African organisations and
+              builders. Subscribe to FSX Insights.
             </p>
 
             <form className="flex w-full flex-col items-start gap-3 sm:flex-row lg:gap-4" onSubmit={handleNewsletterSubmit}>
@@ -242,8 +244,8 @@ export default function Footer() {
         {/* Bottom */}
         <div className="mt-8 border-t border-white/20 pt-5 lg:mt-14 lg:pt-6">
           <p className="text-center text-xs leading-5 text-white/70 lg:text-sm">
-            © 2026 Fransunisoft. All Rights Reserved. | AI Transformation,
-            Talent & Technology for Africa
+            © 2026 Fransunisoft. All Rights Reserved. | Ventures, Talent &amp;
+            Technology for Africa
           </p>
         </div>
       </div>

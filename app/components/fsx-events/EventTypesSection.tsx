@@ -6,14 +6,13 @@ export default function EventTypesSection() {
     <section className="section-layout bg-background">
       <div className="flex items-center gap-4">
         <p className="text-xs font-extrabold whitespace-nowrap uppercase text-primary-600">
-           01-Event Types
+           01: Event Types
         </p>
         <div className="h-px flex-1 bg-neutral-card-border" />
       </div>
 
       <h2 className=" max-w-3xl text-4xl font-semibold leading-tight text-neutral-primary">
-        Programs That Bring Africa&apos;s
-        AI Ecosystem Together.
+        Events and Programmes That Support Practical Innovation.
       </h2>
 
       <div className="mt-8 grid items-start gap-12 lg:grid-cols-[0.82fr_1fr] lg:gap-20">

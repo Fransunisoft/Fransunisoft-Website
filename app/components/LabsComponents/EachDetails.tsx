@@ -20,36 +20,36 @@ export default function EachDetails({ menu }: EachDetailsProps) {
       image: typeof teachingDetails;
     }
   > = {
-    "AI Products": {
-      title: "AI-Powered Products",
+    "AI Powered Products": {
+      title: "AI Powered Products",
       description:
-        "We design and build custom AI applications, platforms, and tools — for organizations with specific use cases and for the FSX venture portfolio.",
+        "We design and develop AI enabled applications, platforms and tools around defined organisational or user needs.",
       image: teachingDetails,
     },
 
-    "MVPs Development": {
+    "MVP Development": {
       title: "MVP Development",
       description:
-        "We turn ideas into functional MVPs that help startups and organizations validate their products quickly and efficiently.",
+        "We turn product ideas into working early versions that can be tested with users, helping teams learn what works before committing to wider development.",
       image: labbuildPhoto,
     },
 
-    "Co-Founding": {
-      title: "Co-Founding",
+    "Venture Development": {
+      title: "Venture Development",
       description:
-        "We partner with ambitious founders to build, validate, and scale innovative technology ventures from the ground up.",
+        "We work with founders and partners to shape, build and validate technology ventures. Roles, investment and ownership arrangements are agreed for each engagement.",
       image: labbuildPhoto2,
     },
 
-    "Build-for-Equity": {
-      title: "Build-for-Equity",
+    "Build Partnerships": {
+      title: "Build Partnerships",
       description:
-        "We build technology products in exchange for equity, helping promising ventures access the technical expertise they need to grow.",
+        "Where suitable, we may explore build for equity arrangements that exchange agreed product development support for an ownership stake. These arrangements are subject to due diligence and a separate agreement.",
       image: labbuildPhoto3,
     },
   };
 
-  const activeDetails = details[menu] ?? details["AI Products"];
+  const activeDetails = details[menu] ?? details["AI Powered Products"];
 
   return (
     <section className="section-layout">

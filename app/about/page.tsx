@@ -1,5 +1,6 @@
 import React from 'react'
 import HeroSection from '../AboutComponent/HeroSection'
+import Milestones from '../AboutComponent/Milestones'
 import Vision from '../AboutComponent/Vision'
 import CoreValue from '../AboutComponent/CoreValue'
 import Founder from '../AboutComponent/Founder'
@@ -10,6 +11,7 @@ export default function page() {
   return (
     <main className={styles.page}>
       <HeroSection />
+      <Milestones />
       <Vision />
       <CoreValue />
       <Founder />

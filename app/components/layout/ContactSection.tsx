@@ -16,7 +16,7 @@ const contactItems = [
   },
   {
     label: "Phone",
-    description: "Call us on weekdays from 9AM - 5PM",
+    description: "Call us on weekdays from 9 AM to 5 PM",
     value: "+2348130706942",
     icon: Phone,
   },
@@ -100,12 +100,13 @@ export default function ContactSection() {
               Get in touch
             </p>
             <h2 className="mt-4 max-w-sm text-2xl font-semibold leading-tight text-white lg:mt-6 lg:text-4xl">
-              Let&apos;s build a transformative AI solutions
+              Let&apos;s discuss what you want to build or improve.
             </h2>
             <p className="mt-4 text-xs leading-5 text-white/75 lg:mt-6 lg:text-base lg:leading-7">
-              Whether you are looking to adopt AI, transform your workforce,
-              build a new product, or explore a partnership with Fransunisoft,
-              we want to hear from you.
+              Whether you are exploring AI adoption, developing your workforce,
+              building a technology product or venture, or looking for an
+              innovation partner, tell us what you need. Our team will help you
+              identify a practical next step.
             </p>
 
             <div className="mt-7 space-y-6 lg:mt-9 lg:space-y-8">
@@ -145,7 +146,7 @@ export default function ContactSection() {
             aria-label="Contact Fransunisoft"
           >
             <p className="mx-auto -mt-9 w-fit rounded-full bg-primary-700 px-4 py-2 text-xs font-bold text-white shadow-sm lg:-mt-11 lg:px-5 lg:text-sm">
-              We reply within 24hrs
+              We will respond within 24 hours.
             </p>
 
             <label>

@@ -34,14 +34,12 @@ export default function ConsultMenu() {
       imgSrc: consult,
       menu: "Consulting",
       headingCard: "FSX Consulting",
-      subheading: "AI strategy & Transformation",
+      subheading: "AI Strategy & Transformation",
       message: (
         <>
-          Our advisory and strategy arm. We work with organizations to define
-          AI vision, build <br />
-          transformation roadmaps, structure governance, and oversee execution
-          from strategy to
-          outcome.
+          We help organisations identify AI opportunities, assess readiness,
+          develop adoption roadmaps and plan for responsible implementation.
+          Where agreed, we also support delivery oversight.
         </>
       ),
       buttonDetails: "Explore FSX Consulting",
@@ -54,10 +52,8 @@ export default function ConsultMenu() {
       subheading: "AI Talent & Workforce Development",
       message: (
         <>
-          Our learning and talent development arm. We design and deliver AI
-          literacy programs, <br />
-          technical upskilling initiatives, and workforce transformation
-          cohorts for organizations and
+          We develop AI literacy, technical skills and practical workforce
+          capabilities through learning programmes for organisations and
           individual builders.
         </>
       ),
@@ -71,11 +67,9 @@ export default function ConsultMenu() {
       subheading: "AI Products & Venture Studio",
       message: (
         <>
-          Our product and venture-building arm. We build AI-powered products,
-          MVPs, and venture
-          backed companies — combining FSX talent, execution infrastructure,
-          and shared
-          ownership to take ideas from concept to launch.
+          We develop AI enabled products, MVPs and technology ventures,
+          combining product thinking, technical capability and structured
+          execution to move ideas towards launch.
         </>
       ),
       buttonDetails: "Explore FSX Labs",
@@ -88,11 +82,9 @@ export default function ConsultMenu() {
       subheading: "Implementation & Infrastructure",
       message: (
         <>
-          Our engineering and implementation arm. We deploy, integrate, and
-          maintain the <br />
-          technology infrastructure that organizations need to run modern,
-          AI-ready operations at
-          scale.
+          We provide engineering and implementation support, including systems
+          integration and the technology infrastructure needed to operate
+          reliable digital and AI enabled solutions.
         </>
       ),
       buttonDetails: "Explore FSX Tech",
@@ -105,11 +97,10 @@ export default function ConsultMenu() {
       subheading: "Innovation Programs & Ecosystem",
       message: (
         <>
-          Our activation and program delivery arm. We design and run innovation
-          summits, demo 
-          days, challenge programs, and ecosystem events that connect
-          organizations, builders 
-          investors, and government.
+          We design and deliver innovation programmes, summits, demo days and
+          ecosystem events that bring organisations, builders, investors and
+          public institutions together around practical challenges and
+          opportunities.
         </>
       ),
       buttonDetails: "Explore FSX Events",
@@ -122,11 +113,9 @@ export default function ConsultMenu() {
       subheading: "Network, Mentors & Partnership",
       message: (
         <>
-          Our ecosystem and network arm. We bring together senior mentors,
-          strategic advisors,
-          institutional partners, and investors to support the organizations,
-          founders, and talent
-          inside the FSX ecosystem.
+          We connect mentors, advisers, institutional partners and investors
+          with organisations, founders and builders across the Fransunisoft
+          ecosystem.
         </>
       ),
       buttonDetails: "Explore FSX Connect",

@@ -12,33 +12,33 @@ export const rootBuildersApplicationUrl =
 export const stackCards: StackCard[] = [
   {
     id: "real-problems",
-    title: "Real Problems. Not Simulations.",
+    title: "Real Challenges",
     description:
-      "Every project is anchored to a real challenge submitted by an organization, startup, government agency, or institution. Participants build deployed solutions, not hypothetical case studies.",
+      "Projects are based on challenges submitted by organisations, startups, public institutions or other partners. Each challenge is reviewed and scoped before it is included in a cohort.",
     color: "#b54c26",
     image: "/rootbuilders-stack-real-problems.webp",
   },
   {
     id: "supervised",
-    title: "Supervised Execution.",
+    title: "Guided Delivery",
     description:
-      "Builders work with mentors, technical reviewers, and delivery leads who help them move from idea to practical implementation.",
+      "Participants work with mentors, reviewers and programme leads who provide guidance as teams develop and test their solutions.",
     color: "#093A6D",
     image: "/rootbuilders-stack-real-problems.webp"
   },
   {
     id: "pipeline",
-    title: "A Real Builder Pipeline.",
+    title: "Builder Opportunities",
     description:
-      "RootBuilders helps identify capable African builders and connects them to opportunities across the Fransunisoft ecosystem.",
+      "RootBuilders helps participants develop practical experience and may connect them to ventures, projects and opportunities across the Fransunisoft ecosystem and partner network. Opportunities depend on programme needs and availability.",
     color: "#373737",
     image: "/rootbuilders-stack-real-problems.webp"
   },
   {
     id: "integrated",
-    title: "AI-Integrated From Day One.",
+    title: "AI in the Workflow",
     description:
-      "Every track teaches builders how to use AI as part of research, design, development, testing, delivery, and decision-making.",
+      "Participants explore how AI tools can support research, design, development, testing and decision making, with appropriate human review.",
     color: "#12675f",
     image: "/rootbuilders-stack-real-problems.webp"
   },
@@ -47,7 +47,7 @@ export const stackCards: StackCard[] = [
 export const eligibilityCards = [
   {
     title: "All Skill Levels",
-    text: "Beginners, intermediate, and advanced builders are all welcome. What matters is commitment.",
+    text: "Applicants with different levels of experience are welcome where they meet the requirements of the selected track and are ready to commit to the programme.",
   },
   {
     title: "Career Switchers",
@@ -55,56 +55,56 @@ export const eligibilityCards = [
   },
   {
     title: "Students & NYSC",
-    text: "Build while studying or during your service year. Graduate with a real portfolio, not just a certificate.",
+    text: "Students and National Youth Service Corps members can use the programme to develop practical skills and build project experience alongside their studies or service year.",
   },
   {
     title: "Working Professionals",
-    text: "Up-skill and build your AI and tech portfolio while maintaining your current role.",
+    text: "Upskill and build your AI and tech portfolio while maintaining your current role.",
   },
 ];
 
 export const requirements = [
-  ["Age", "18-55 years. Exceptional students 16-17 with strong skills and maturity are welcome where required."],
-  ["Location", "Africa-focused. Nigerian as primary starting point. Remote-first with in-person events."],
-  ["Commitment", "20+ hours per week across a 5-6 month program cycle. Real teams, real timelines, real accountability."],
+  ["Age", "18 to 55."],
+  ["Location", "Africa focused, with Nigeria as the primary starting point. Remote first, with in person events."],
+  ["Commitment", "10–15 hours per week over a 12-week (three-month) cohort cycle, including weekly check-ins, scheduled sessions and milestone deliverables."],
 ];
 
 export const tracks = [
-  ["Product Management", "AI-driven roadmapping and prioritization"],
+  ["Product Management", "AI driven roadmapping and prioritisation"],
   ["Data Analysis & Visualisation", "AI insights and intelligence"],
   ["AI Engineering", "Building intelligent systems and models"],
-  ["UI/UX Design", "Human-centered AI product design"],
-  ["Frontend Development", "AI-enhanced user experiences"],
-  ["Quality Assurance", "Automated and AI-assisted testing"],
-  ["Cybersecurity", "AI-powered threat detection and response"],
+  ["UI/UX Design", "Human centred AI product design"],
+  ["Frontend Development", "AI enhanced user experiences"],
+  ["Quality Assurance", "Automated and AI assisted testing"],
+  ["Cybersecurity", "AI powered threat detection and response"],
   ["DevOps & Cloud Computing", "AI deployment infrastructure"],
-  ["Backend Development", "Scalable AI-ready infrastructure"],
+  ["Backend Development", "Scalable AI ready infrastructure"],
   ["Hardware & Robotics Engineering", "Physical AI systems"],
 ];
 
 export const faqs = [
   {
     question: "What is RootBuilders?",
-    answer: "RootBuilders is a program by Fransunisoft that connects builders (developers, designers, and product managers), founders, and real businesses (SMEs) to solve real operational problems and build real ventures — in structured, time-bound cohorts.",
+    answer: "RootBuilders is Fransunisoft's builder ecosystem and execution platform. It brings builders, founders and organisations together to work on real operational challenges and develop technology solutions through structured cohorts.",
   },
   {
     question: "How do I join?",
-    answer: "You register on the platform and select your role first — Builder, Founder, or SME/Organisation — since each path has its own application form. Admin accounts are internal only; there's no public sign-up for admins",
+    answer: "Register through the RootBuilders platform and select the relevant application path. The available routes and application requirements are shown on the platform when a cohort is open.",
   },
   {
     question: "Do I get a certificate?",
-    answer: "Yes — once admin marks you as Graduated, a shareable completion certificate is generated with your name, cohort details, and the products you contributed to.",
+    answer: "Participants who meet the programme's completion requirements may receive a certificate. The completion requirements for each cohort are shared when the cohort opens.",
   },
   {
     question: "What do I need to apply as a founder?",
-    answer: "Your startup stage, a problem statement (100–600 characters), your target customer, team size, and a motivation statement. A startup name is optional if you're pre-idea.",
+    answer: "Your startup stage, a problem statement (100 to 600 characters), your target customer, team size, and a motivation statement. A startup name is optional if you're at the idea stage.",
   },
   {
-    question: "As an Organization, what happens after I submit a problem?",
-    answer: "You get a reference number and a confirmation email. Admin reviews it for quality and fit, then either approves it, declines it with a reason, or asks for more information.",
+    question: "What happens after an organisation submits a challenge?",
+    answer: "The team reviews the submission for relevance, clarity and suitability. Fransunisoft may approve it, request more information or explain why it is not suitable for the current cohort.",
   },
   {
     question: "What is Demo Day / the Showcase?",
-    answer: "An event — in-person, virtual, or hybrid — where teams present what they've built. There's a public pre-event page with event details and featured teams, and, after the event, an archive page summarizing outcomes and demo links.",
+    answer: "It is an in person, virtual or hybrid event where teams present what they've built. A public pre event page features event details and participating teams. After the event, an archive page summarises the outcomes and provides links to the demos.",
   },
 ];
