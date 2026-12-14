@@ -55,9 +55,9 @@ export default function StackCards() {
       textColor: "text-white",
       bg: "bg-[#125C57]",
       description:
-        "We help organizations understand where AI fits in their operations, define a practical adoption roadmap, identify high-impact use cases, and build the internal governance to move from pilot to deployment.",
+        "We help organisations identify where AI can add value, assess their readiness, prioritise relevant use cases and develop a practical roadmap for adoption. We also support governance and implementation planning so that strategy is connected to delivery.",
       idealFor:
-        "Enterprises, government agencies, financial institutions, and development organizations starting their AI journey.",
+        "Businesses, public institutions, financial services organisations and development organisations exploring or expanding their use of AI.",
       idealForColor: "text-white",
     },
     {
@@ -66,9 +66,9 @@ export default function StackCards() {
       textColor: "text-black",
       bg: "bg-accent-500",
       description:
-        "We design and deliver targeted AI capability programs for organizations — upskilling leadership teams, technical staff, and operational workforce with the skills needed to work alongside AI systems.",
+        "We help leaders and teams build the knowledge and practical skills to work with AI. Programmes can be designed for executives, technical teams and operational staff, based on organisational needs and existing capability.",
       idealFor:
-        "Organizations scaling their internal AI capability without replacing their workforce.",
+        "Organisations preparing their people to use, manage and support AI enabled ways of working.",
       idealForColor: "text-black",
     },
     {
@@ -77,9 +77,9 @@ export default function StackCards() {
       textColor: "text-white",
       bg: "bg-primary-500",
       description:
-        "We build custom AI-powered tools, products, and platforms — from intelligent workflow automation to predictive analytics, NLP tools, and sector-specific AI applications built for African context.",
+        "We design and develop digital and AI enabled tools, products and platforms around defined user and operational needs. Solutions may include workflow automation, data driven applications and other use case specific tools, subject to technical and data requirements.",
       idealFor:
-        "Organizations needing bespoke AI solutions rather than off-the-shelf products.",
+        "Organisations and founders that need a tailored digital product or technology solution.",
       idealForColor: "text-white",
     },
     {
@@ -88,9 +88,9 @@ export default function StackCards() {
       textColor: "text-black",
       bg: "bg-[#e9f6f5]",
       description:
-        "We design and run structured innovation programs — challenge-based cohorts, problem-solving sprints, and institutional hackathons — that connect your organization's real problems with Africa's best builders and AI talent.",
+        "We design and support innovation programmes, challenge based cohorts, problem solving sprints and hackathons that connect clearly defined organisational challenges with builders, experts and potential solution teams.",
       idealFor:
-        "Governments, development organizations, and enterprises wanting to activate innovation at scale.",
+        "Public institutions, development organisations and businesses seeking structured ways to source and test solutions.",
       idealForColor: "text-[#20a89f]",
     },
     {
@@ -99,9 +99,9 @@ export default function StackCards() {
       textColor: "text-black",
       bg: "bg-[#FFF0eb]",
       description:
-        "We co-found and build AI-first ventures from the ground up — applying our execution studio model to transform validated ideas into investable companies, with shared ownership and structured delivery.",
+        "We work with founders and organisations to develop and validate technology ventures, from shaping an idea and building an initial product to exploring routes to market. Any co founding or equity arrangement is agreed on a case by case basis.",
       idealFor:
-        "Founders, institutional innovators, and organizations wanting to launch new digital or AI ventures.",
+        "Founders and organisations developing new digital products or venture ideas.",
       idealForColor: "text-[#ff895D]",
     },
     {
@@ -110,9 +110,9 @@ export default function StackCards() {
       textColor: "text-black",
       bg: "bg-[#E7EEF5]",
       description:
-        "We implement the technology infrastructure your organization needs to run — from cloud architecture and systems integration to data pipelines, product development, and ongoing engineering support.",
+        "We support the technical foundations required to build and operate digital products, including cloud architecture, systems integration, data pipelines, product engineering and ongoing technical support.",
       idealFor:
-        "Organizations modernizing their technology stack or building new digital infrastructure.",
+        "Organisations modernising existing systems or developing new digital infrastructure.",
       idealForColor: "text-[#0d519a]",
     },
   ];

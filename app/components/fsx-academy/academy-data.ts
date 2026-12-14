@@ -1,18 +1,18 @@
 export const academyHighlights = [
   {
-    title: "AI Workforce Transformation Programs",
+    title: "AI Workforce Development",
     description:
-      "We design and deliver structured AI capability programs for your entire organization - from executive AI literacy sessions to deep technical upskilling for engineering and operations teams.",
+      "We design learning programmes for different levels of an organisation, from AI awareness for leaders to practical and technical training for teams.",
   },
   {
-    title: "Custom Learning Programs",
+    title: "Custom Learning Programmes",
     description:
-      "Every program is designed around your organization's industry, current capability baseline, and target transformation outcomes. No generic curricula.",
+      "We shape learning around your organisation's sector, current capabilities and objectives, with content and delivery agreed during programme design.",
   },
   {
-    title: "RootBuilders - Execution Pipeline",
+    title: "RootBuilders",
     description:
-      "RootBuilders is FSX Academy's flagship execution program - where talent teams solve real organizational problems. Organizations partner with us to submit challenges and receive working solutions.",
+      "RootBuilders is Fransunisoft's builder ecosystem and execution platform. It works closely with FSX Academy and operates as a platform in its own right. Organisations can submit suitable challenges for review and potential inclusion in a cohort.",
   },
 ];
 

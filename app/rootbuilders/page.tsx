@@ -32,8 +32,8 @@ const processSteps = [
   "Submit your problem brief via the RootBuilders portal.",
   "Fransunisoft reviews and scopes the challenge for suitability.",
   "A dedicated talent team is assigned and briefed.",
-  "Teams build and iterate over 8-10 weeks under FSX supervision.",
-  "You review the solution at Demo Day and decide on deployment.",
+  "Selected teams develop and test a solution over the agreed programme timeline, with guidance from the RootBuilders team.",
+  "The organisation reviews the work at a showcase or agreed presentation and considers possible next steps, including further testing or deployment.",
 ];
 
 const rootBuildersSocialLinks: { Icon: IconType; label: string; href: string }[] = [
@@ -71,7 +71,7 @@ function Hero() {
         <div className="relative max-w-[760px]">
           <div className="mx-auto mb-5 inline-flex items-center gap-2 rounded-full border  bg-white px-4 py-3 text-sm font-semibold shadow-sm text-[#333333] shadow-sm">
             <span className="h-2 w-2 rounded-full bg-accent-500" />
-            A FSX Academy initiative by Fransunisoft
+            A Fransunisoft builder ecosystem and execution platform
           </div>
 
           <Image
@@ -97,13 +97,14 @@ function Hero() {
           <h1 className="text-[38px] font-black leading-[1.02] sm:text-5xl lg:text-[62px]">
             Solve <span className="text-primary-600 text-2xl! sm:text-5xl! font-bold!">Real Problems.</span>
             <br />
-            Build With <span className="text-accent-500 text-2xl! sm:text-5xl! font-bold!">AI.</span> Create
-            Real Impact.
+            Build Practical Skills. Create Solutions With <span className="text-accent-500 text-2xl! sm:text-5xl! font-bold!">AI.</span>
           </h1>
           <p className="mx-auto mt-5 max-w-[650px] text-sm leading-7 ">
-            RootBuilders is Fransunisoft&apos;s flagship execution program - where
-            African talent teams use AI and technology to solve real problems
-            submitted by organizations, governments, and institutions.
+            RootBuilders is Fransunisoft&apos;s builder ecosystem and execution
+            platform. It brings builders, founders and organisations together in
+            structured cohorts to work on real challenges. Participants apply
+            technology and AI to develop practical solutions, build project
+            experience and take ideas further.
           </p>
 
           <div className="mt-7 flex flex-col justify-center gap-3 sm:flex-row">
@@ -124,7 +125,7 @@ function Hero() {
               size="md"
               className="h-11 border-[#aeb8c2] bg-white px-7 text-sm font-bold text-[#333]"
             >
-              Submit Organizational Challenge
+              Submit Organisational Challenge
             </Button>
           </div>
         </div>
@@ -152,13 +153,12 @@ function WhyRootBuilders() {
     <section id="why" className=" section-layout">
       <SectionEyebrow number="01" label="Why RootBuilders" />
       <h2 className="mt-6 max-w-[960px] font-black leading-tight text-[#333] lg:text-[42px]">
-        From learning to execution.
-
-        From talent to transformation.
+        Learn by Building. Develop Skills Through Real Challenges.
       </h2>
       <p className="mt-3 max-w-[540px] text-sm font-bold leading-6 lg:text-base">
-        RootBuilders is designed to give builders, founders, and creators access
-        to the support they need to grow, from idea stage to real-world impact.
+        RootBuilders gives builders, founders and creators a structured
+        environment to develop ideas, work with others and gain practical
+        experience solving problems.
       </p>
       <RootBuildersStack />
     </section>
@@ -174,17 +174,17 @@ function SummitBand() {
             RootBuilders Summit
           </h2>
           <p className="mt-4 max-w-[520px] text-sm leading-7 text-white/78">
-            An annual convergence of builders, AI practitioners, founders,
-            institutional partners, and ecosystem leaders - showcasing solutions
-            built during RootBuilders cohorts and exploring the future of
-            AI-driven problem solving across Africa.
+            RootBuilders Summit brings together builders, founders,
+            practitioners and institutional partners to share work from the
+            programme and discuss practical approaches to technology led problem
+            solving.
           </p>
           <Button
             href="/events"
             variant="outlineLight"
             className="mt-7 h-10 px-5 text-sm font-bold"
           >
-            Explore FSX Event
+            Explore FSX Events
             <ArrowRight className="h-4 w-4" />
           </Button>
         </div>
@@ -219,17 +219,17 @@ function ChallengeBand() {
             RootBuilders.
           </h2>
           <p className="mt-5 max-w-[460px] text-sm leading-7 text-white/75">
-            Organizations, government agencies, enterprises, SMEs, and
-            development institutions can submit real operational challenges to
-            RootBuilders. A supervised team of AI-trained builders will work to
-            design and develop a solution during the cohort cycle.
+            Organisations can submit operational or service delivery challenges
+            for consideration. Fransunisoft reviews each submission for
+            suitability and scope. If selected, a team may work on the challenge
+            during a cohort, with the expected deliverables agreed in advance.
           </p>
           <Button
             href="/#contact"
             variant="accent"
             className="mt-7 h-10 px-5 text-sm font-bold"
           >
-            Submit Organizational Challenge
+            Submit Organisational Challenge
             <ArrowRight className="h-4 w-4" />
           </Button>
         </div>
@@ -316,9 +316,9 @@ function Tracks() {
     <section id="tracks" className="section-layout">
       <SectionEyebrow number="03" label="Tracks" />
       <h2 className="mt-8 max-w-[1120px] font-black leading-[1.08] text-[#333] sm:text-[44px] lg:text-[64px]">
-        Choose Your Track. Build with AI
+        Choose a Track. Build Practical
         <br />
-        Across Every Discipline.
+        Technology Skills With AI.
       </h2>
 
       <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-12 lg:gap-x-7 lg:gap-y-7">
@@ -349,16 +349,16 @@ function Projects() {
     {
       label: "FSX Challenges",
       title: "Structured Practice Projects",
-      text: "Solve real problems through guided challenges designed to build your portfolio and sharpen your skills with practical and hands-on experience.",
+      text: "Work on guided projects designed to strengthen your skills, help you apply what you learn and develop work you can include in your portfolio.",
       bullets: [
-        "Curated real-world challenges",
-        "Portfolio-grade projects",
+        "Curated real world challenges",
+        "Portfolio grade projects",
         "Skill progression tracking",
       ],
     },
     {
       label: "Your Ideas",
-      title: "Participant-Led Projects",
+      title: "Participant Led Projects",
       text: "Pitch your own product ideas and get mentorship to bring them to life. Build something meaningful that solves problems you care about.",
       bullets: [
         "Bring your vision to life",
@@ -430,7 +430,8 @@ function Faq() {
           You&apos;ve Got Questions?
         </h2>
         <p className="text-center text-sm leading-6 text-[#74808a]">
-          We&apos;ve got you covered on any of your doubts
+          Find answers to common questions about applying, participating and
+          working with RootBuilders.
         </p>
         <div className="mt-7 space-y-3">
           {faqs.map(({ question, answer }) => (
@@ -479,9 +480,9 @@ function BottomCta() {
           That Matter for Africa?
         </h2>
         <p className="relative z-10 mx-auto mt-4 max-w-[460px] text-center text-sm leading-6 text-white/80">
-          Join RootBuilders and become part of a generation of African builders
-          using AI to solve real problems. Applications for the next cohort are
-          open now.
+          Join RootBuilders to develop practical skills, work with other
+          builders and use technology to address real challenges. Check the
+          platform for current cohort dates and application status.
         </p>
         <div className="relative z-10 mt-7 flex flex-col items-center gap-3">
           <Button
@@ -499,7 +500,7 @@ function BottomCta() {
             variant="outlineLight"
             className="h-10 w-fit px-6 text-sm font-bold"
           >
-            Submit Your Organization Challenge
+            Submit Your Organisation Challenge
             <ArrowRight className="h-4 w-4" />
           </Button>
         </div>
@@ -521,7 +522,7 @@ function RootBuildersFooter() {
     <footer className="bg-[#e8f2f8] text-center">
       <div className="section-layout">
         <div className="mx-auto max-w-[860px]">
-          <p className="text-sm font-bold text-[#8b98a5]">Our Parent Organization</p>
+          <p className="text-sm font-bold text-[#8b98a5]">Our Parent Organisation</p>
           <div className="mt-2 flex items-center justify-center gap-3">
             <span className="font-heading text-[30px] font-black text-primary-700">
               Powered by
@@ -535,10 +536,11 @@ function RootBuildersFooter() {
             />
           </div>
           <p className="mx-auto mt-4 max-w-[720px] text-sm leading-7 text-[#5e6872]">
-            Root Builders is an initiative of Fransunisoft - a venture studio
-            building the next generation of African tech talent and products.
-            Through FSX Academy and our portfolio of ventures, we&apos;re creating
-            opportunities for builders across Africa.
+            RootBuilders is a Fransunisoft initiative that connects African
+            talent with practical technology challenges. Through structured
+            cohorts and the wider FSX ecosystem, including FSX Academy, FSX Labs
+            and FSX Events, participants can develop skills, project experience
+            and professional connections.
           </p>
           <p className="mt-4 text-sm font-bold text-[#58636d]">
             Follow us on social media to stay updated on opportunities, events,
@@ -570,7 +572,7 @@ function RootBuildersFooter() {
       <div className="bg-primary-600">
         <div className="section-layout section-layout--compact text-center">
           <p className="text-xs font-semibold text-white/85">
-            2026 Root Builders by Fransunisoft. All Rights Reserved.
+            2026 RootBuilders by Fransunisoft. All Rights Reserved.
           </p>
         </div>
       </div>

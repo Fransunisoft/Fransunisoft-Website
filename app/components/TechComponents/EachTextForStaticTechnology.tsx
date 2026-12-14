@@ -2,27 +2,27 @@ const technologyServices = [
   {
     title: "Cloud Infrastructure & Architecture",
     description:
-      "We design and deploy cloud architecture that supports modern, AI-ready operations — from initial setup to multi-region scale, security hardening, and cost optimisation.",
+      "We design and configure cloud environments to support digital products and organisational systems, taking account of security, performance, resilience and cost.",
   },
   {
     title: "Systems Integration",
     description:
-      "We connect your existing systems, data sources, and third-party platforms into a coherent technology ecosystem that works reliably across your organization.",
+      "We connect existing systems, data sources and third party platforms so information and workflows can operate more effectively across an organisation.",
   },
   {
     title: "AI Infrastructure",
     description:
-      "We build and deploy the data pipelines, model deployment infrastructure, and monitoring systems that AI solutions require to function reliably in production environments.",
+      "We support the data pipelines, deployment environments and monitoring required to run AI enabled applications reliably. Scope depends on the organisation's data and technical readiness.",
   },
   {
     title: "Product Engineering",
     description:
-      "We provide dedicated engineering teams for ongoing product development, feature delivery, technical debt management, and platform scale for both FSX ventures and client organizations.",
+      "We provide product development and engineering support for agreed projects, including feature development, maintenance and improvements to existing platforms.",
   },
   {
-    title: "Technology Health Reviews",
+    title: "Technology Reviews",
     description:
-      "We conduct structured technology audits for organizations — assessing current systems, identifying risk, and producing a clear modernisation roadmap.",
+      "We review existing systems, identify technical risks and opportunities for improvement, and recommend practical next steps for modernisation.",
   },
 ];
 

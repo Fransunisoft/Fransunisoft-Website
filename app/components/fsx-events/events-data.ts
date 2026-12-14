@@ -2,26 +2,26 @@ export const eventTypes = [
   {
     title: "RootBuilders Summit",
     description:
-      "The annual convergence of AI builders, founders, operators, and institutional partners - showcasing solutions built during RootBuilders cohorts and exploring the future of AI-driven problem solving across Africa.",
+      "A gathering for builders, founders, practitioners and partners to share work from RootBuilders cohorts and discuss technology led problem solving.",
   },
   {
     title: "AI Transformation Forums",
     description:
-      "Structured executive events for organizational leaders - combining expert sessions, peer exchange, and practical workshops on AI strategy and adoption in the African context.",
+      "Sessions for organisational leaders to explore AI strategy, adoption, workforce readiness and practical implementation through expert input and peer discussion.",
   },
   {
-    title: "Innovation Challenge Programs",
+    title: "Innovation Challenge Programmes",
     description:
-      "We design and run structured challenge programs for government agencies, enterprises, and development organizations - mobilizing builder teams to solve submitted problems under a structured competition or program format.",
+      "Structured programmes that invite organisations to define challenges and engage teams to research, develop and present potential solutions.",
   },
   {
     title: "Demo Days & Product Showcases",
     description:
-      "We run demo days that showcase products built inside FSX Labs and RootBuilders - connecting startups and solutions with investors, organizations, and potential partners.",
+      "Events where participating teams present products or prototypes to organisations, potential users, partners and investors.",
   },
   {
     title: "Custom Ecosystem Events",
     description:
-      "We design and deliver bespoke ecosystem events for organizations, government bodies, and institutional partners - from innovation bootcamps to ecosystem convenings and stakeholder summits.",
+      "Bespoke events and convenings designed around an organisation's objectives, audience and desired outcomes.",
   },
 ];

@@ -11,7 +11,7 @@ export default function Challenge() {
           <div>
             <div className="flex items-center gap-4">
               <p className="font-body whitespace-nowrap text-primary-500">
-                01 - THE CHALLENGE
+                01: THE CHALLENGE
               </p>
 
               <hr className="h-px flex-1 border-0 bg-neutral-border" />
@@ -19,15 +19,17 @@ export default function Challenge() {
 
             <div className="mt-2">
               <h2 className="font-heading text-[32px] ">
-                Africa is at an AI Inflection
-                Point. Most Organizations <br />
-                Aren&apos;t Ready.
+                Africa&apos;s AI Opportunity Is Growing. <br />
+                Is Your Organisation Ready?
               </h2>
 
               <p className="mt-6 font-heading leading-tight ">
-                Artificial intelligence is reshaping industries globally.
-                African organizations face a critical window — adopt now or fall
-                further behind. The barriers are real but solvable.
+                Artificial intelligence is changing how businesses operate, how
+                institutions deliver services and how people work. For African
+                organisations, the opportunity is significant. But taking
+                advantage of it requires more than access to AI tools. It
+                requires a clear strategy, capable people, suitable technology
+                and the ability to turn ideas into working solutions.
               </p>
             </div>
           </div>

@@ -27,7 +27,7 @@ export const connectAudiences: ConnectAudience[] = [
     title: "For mentors and advisors",
     subtitle: "Join as a Mentor or Advisor",
     description:
-      "FSX Connect brings together senior professionals across AI, technology, product, finance, government, and ecosystem building to mentor builders, advise ventures, and shape the organizations we work with.",
+      "We connect professionals across AI, technology, product, finance, policy and ecosystem development with opportunities to mentor builders, advise ventures and contribute specialist knowledge.",
     image: {
       src: "/connect-modal-mentors.webp",
       alt: "FSX Connect mentoring builders session",
@@ -41,7 +41,7 @@ export const connectAudiences: ConnectAudience[] = [
       bullets: [
         "Mentor RootBuilders and FSX Academy teams through real product and venture challenges",
         "Share domain expertise across AI, technology, product, finance, policy, and growth",
-        "Support ventures with go-to-market, investor readiness, and operational decision-making",
+        "Support ventures with go to market, investor readiness, and operational decision making",
         "Participate in expert sessions, reviews, workshops, and venture advisory engagements",
       ],
     },
@@ -49,24 +49,24 @@ export const connectAudiences: ConnectAudience[] = [
   {
     id: "partners",
     eyebrow: "Partner With Fransunisoft",
-    title: "For partners and institution",
+    title: "For Partners and Institutions",
     subtitle: "Partner With Fransunisoft",
     description:
-      "FSX Connect manages Fransunisoft's institutional partnerships - with universities, government agencies, development organizations, corporate partners, and international ecosystem bodies.",
+      "We work with universities, public institutions, development organisations, businesses and ecosystem bodies to explore collaboration on talent development, innovation programmes, research and technology adoption.",
     image: {
       src: "/connect-modal-partners.webp",
       alt: "FSX Connect partnership handshake",
     },
     modal: {
-      title: "For partner and institution",
+      title: "For Partners and Institutions",
       image: {
         src: "/connect-modal-partners.webp",
         alt: "FSX Connect partners and institutions modal image",
       },
       bullets: [
-        "Co-design talent, innovation, and venture-building programmes",
-        "Access skilled RootBuilders teams for real-world projects",
-        "Launch joint research, digital transformation, and capacity-building initiatives",
+        "Co design talent, innovation, and venture building programmes",
+        "Access skilled RootBuilders teams for real world projects",
+        "Launch joint research, digital transformation, and capacity building initiatives",
         "Support entrepreneurship, AI adoption, and technology ecosystem development",
         "Connect with founders, mentors, experts, and emerging ventures across the FSX network",
       ],
@@ -78,7 +78,7 @@ export const connectAudiences: ConnectAudience[] = [
     title: "For investors",
     subtitle: "Access the FSX Deal Flow",
     description:
-      "Investors connected through FSX Connect get early access to ventures built inside FSX Labs and RootBuilders - with the benefit of FSX's execution oversight and the confidence of teams that have shipped real products.",
+      "FSX Connect can introduce interested investors to ventures and products developed within the Fransunisoft ecosystem. Any investment opportunity is subject to independent due diligence and terms agreed with the venture.",
     image: {
       src: "/connect-modal-investors.webp",
       alt: "FSX Connect investor deal flow",
@@ -90,10 +90,10 @@ export const connectAudiences: ConnectAudience[] = [
         alt: "FSX Connect investors modal image",
       },
       bullets: [
-        "Early access to AI-first ventures developed within FSX Labs",
-        "Curated opportunities from founders and RootBuilders teams that have built real products",
-        "Greater confidence through FSX execution oversight and venture support",
-        "Visibility into product progress, team capability, and market validation",
+        "Early access to ventures developed within FSX Labs",
+        "Opportunities from founders and RootBuilders teams with working products",
+        "Execution oversight and venture support from FSX",
+        "Visibility into product progress, team capability and market validation, where available",
         "Opportunities to engage ventures before wider fundraising rounds",
       ],
     },

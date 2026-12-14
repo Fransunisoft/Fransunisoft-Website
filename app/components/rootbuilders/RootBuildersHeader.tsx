@@ -8,12 +8,12 @@ import Button from "@/app/components/ui/Button";
 import { rootBuildersApplicationUrl } from "@/app/components/rootbuilders/rootbuilders-data";
 
 const links = [
-  { name: "Why Root Builders", href: "#why" },
+  { name: "Why RootBuilders", href: "#why" },
   { name: "Tracks", href: "#tracks" },
   { name: "FAQs", href: "#faq" },
 ];
 const action = {
-  name: "Join Root Builders",
+  name: "Join RootBuilders",
   href: rootBuildersApplicationUrl,
   target: "_blank",
   rel: "noopener noreferrer",

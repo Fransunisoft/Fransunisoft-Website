@@ -10,7 +10,7 @@ import styles from "./page.module.css";
 
 export const metadata: Metadata = {
   title: "Claude AI Architect Accelerator | Fransunisoft",
-  description: "A career & business transformation programme — from zero technical skills to a Certified Claude AI Architect. Delivered in Nigeria by Fransunisoft.",
+  description: "A structured learning programme introducing participants to Claude and AI workflows, with progression into more technical topics. Delivered in Nigeria by Fransunisoft in collaboration with Biz Boosters Academy.",
 };
 
 function RegisterLink({ children = "Register your Interest", accent = false }: { children?: ReactNode; accent?: boolean }) {
@@ -27,26 +27,26 @@ export default function ClaudeAcceleratorPage() {
       <div className={styles.page}>
         <HeroSection
           className={styles.hero}
-          eyebrow={<p className={styles.partner}><span aria-hidden="true" />Powered by Fransunisoft · Official <strong className="">Biz Boosters</strong> Partner for Nigeria</p>}
+          eyebrow={<p className={styles.partner}><span aria-hidden="true" />Powered by Fransunisoft, in collaboration with <strong className="">Biz Boosters Academy</strong></p>}
           title={<>Claude AI Architect<br /><span>Accelerator</span></>}
-          description={<>A career &amp; business transformation programme — from zero technical skills to a Certified Claude AI Architect. Delivered in Nigeria by <strong>Fransunisoft.</strong></>}
+          description={<>A structured learning programme introducing participants to Claude and AI workflows, with progression into more technical topics. Delivered in Nigeria by <strong>Fransunisoft</strong> in collaboration with Biz Boosters Academy.</>}
           image={{ src: "/claude-accelerator-hero.webp", alt: "Professionals discussing AI workflows together around a laptop", width: 1348, height: 1008 }}
           primaryAction={{ label: "Register Your Interest", href: registrationUrl }}
           secondaryAction={{ label: "Explore the Programme", href: "#pathway", variant: "outline" }}
-          afterActions={<p className={styles.heroNote}>No payment now — register interest and we will confirm your spot &amp; pricing details.</p>}
+          afterActions={<p className={styles.heroNote}>No payment now. Register your interest and we will confirm your spot and pricing details.</p>}
         />
         <dl className={cn("section-layout", styles.stats)} aria-label="Programme at a glance">
-          {[['14 Weeks', 'Full Pathway'], ['₦150k', 'Starting from'], ['Live', 'Weekend Sessions'], ['CCA-F', 'Certification']].map(([value, label]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}
+          {[['14 Weeks', 'Full Pathway'], ['₦150k', 'Starting from'], ['Live', 'Weekend Sessions'], ['CCA-F', 'Preparation Track']].map(([value, label]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}
         </dl>
         <section id="pathway" className="section-layout" aria-labelledby="pathway-title">
           <SectionLabel>01 - THE PATHWAY</SectionLabel>
-          <h2 id="pathway-title">From zero technical skills to a<br />Certified Claude AI Architect</h2>
-          <p className={styles.sectionIntro}>Three progressive levels. Start anywhere — or take the Full<br className={styles.desktopBreak} /> Pathway and we&apos;ll take you all the way.</p>
+          <h2 id="pathway-title">Build Your Understanding of Claude and Progress Towards Practical AI Skills</h2>
+          <p className={styles.sectionIntro}>The programme is organised into three learning stages. Participants can select an individual stage or follow the full pathway, subject to the current cohort structure and entry requirements.</p>
           <div className={styles.pathwayGrid}>
             {levels.map(level => <article key={level.title} className={styles.level}><h3>{level.title}</h3><p className={styles.tag}>{level.duration}</p><p className={styles.levelDescription}>{level.description}</p><RegisterLink /></article>)}
             <article className={styles.level}>
               <span className={styles.recommended}><Star size={16} fill="currentColor" aria-hidden="true" />Recommended</span>
-              <h3>Full Pathway — all 3 levels</h3><p className={styles.tag}>14 weeks</p><p className={styles.levelDescription}>The complete journey, zero to certified. Recommended if you&apos;re starting fresh and want the credential.</p><RegisterLink />
+              <h3>Full Pathway, all 3 levels</h3><p className={styles.tag}>14 weeks</p><p className={styles.levelDescription}>The full learning pathway across all three stages. The curriculum, schedule and entry requirements are confirmed at registration.</p><RegisterLink />
             </article>
           </div>
         </section>
@@ -62,16 +62,16 @@ export default function ClaudeAcceleratorPage() {
           <SectionLabel>04 - NIGERIA PRICING</SectionLabel><h2 id="pricing-title">Pick Your Package</h2><p className={styles.sectionIntro}>Instalment plans available. Employer invoice on request.</p>
           <div className={styles.pricingPanel}>
             <div className={styles.priceGrid}>{packages.map((item, index) => <article key={item.title} className={cn(styles.priceCard, index === 3 && styles.featuredPrice)}>{index === 3 && <span className={styles.featuredLabel}>Most Complete</span>}<p className={styles.price}>{item.price}</p><h3>{item.title}</h3><p className={styles.packageDetail}>{item.detail}</p></article>)}</div>
-            <p className={styles.pricingNote}>UK diaspora rate: £249. Early-bird discount (25% off) for the first 20 registrations. All prices subject to confirmation — register interest first.</p>
+            <p className={styles.pricingNote}>Package inclusions, exam fees and instalment options are confirmed at registration. Prices are subject to change before a place is confirmed.</p>
           </div>
         </section>
         <section id="cohorts" className="section-layout" aria-labelledby="cohorts-title">
-          <SectionLabel>05 - COHORT SCHEDULE</SectionLabel><h2 id="cohorts-title">Upcoming Cohorts</h2>
-          <div className={styles.cohortGrid}>{cohorts.map(cohort => <article key={cohort.name} className={styles.cohort}><p className={styles.cohortName}>{cohort.name}</p><h3>{cohort.dates}</h3><p className={styles.cohortDetail}>Weekend sessions · Live on Zoom · WhatsApp community</p><RegisterLink>{cohort.action}</RegisterLink></article>)}</div>
+          <SectionLabel>05 - COHORT SCHEDULE</SectionLabel><h2 id="cohorts-title">Cohorts</h2>
+          <div className={styles.cohortGrid}>{cohorts.map(cohort => <article key={cohort.name} className={styles.cohort}><p className={styles.cohortName}>{cohort.name}</p><h3>{cohort.dates}</h3><p className={styles.cohortDetail}>{cohort.detail}</p><RegisterLink>{cohort.action}</RegisterLink></article>)}</div>
         </section>
         <section className={styles.finalCta} aria-labelledby="register-title">
           <div className={cn("section-layout", styles.finalInner)}>
-            <div><h2 id="register-title">Be Among The First Certified<br />Claude <span>AI Architects In Nigeria</span></h2><p>Places are limited. Register your interest now — no payment required at this stage.<br /> Fransunisoft will confirm your spot and share full details.</p><p>Questions? Contact us at <a href="mailto:hello@fransunisoft.com">hello@fransunisoft.com</a></p></div>
+            <div><h2 id="register-title">Explore the <span>Claude AI Architect Accelerator</span></h2><p>Register your interest to receive confirmed programme information, including the curriculum, schedule, fees and certification arrangements. Review the details before making a payment.</p><p>Questions? Contact us at <a href="mailto:hello@fransunisoft.com">hello@fransunisoft.com</a></p></div>
             <RegisterLink accent>Register Your Interest Now</RegisterLink>
           </div>
         </section>

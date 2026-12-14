@@ -10,9 +10,8 @@ export default function VMTabs() {
           <p className="mb-5 font-body! text-accent-500">VISION</p>
 
           <h3 className=" font-bold  text-white">
-            To become Africa&apos;s most trusted AI Transformation, Talent &
-            Technology company — the partner organizations turn to when they are
-            serious about building the future.
+            To become a trusted African partner for venture building, talent
+            development, AI transformation and technology implementation.
           </h3>
         </div>
 
@@ -24,9 +23,9 @@ export default function VMTabs() {
           <p className="mb-5 font-body text-accent-500">MISSION</p>
 
           <h3 className="text-3xl font-bold leading-[1.08] text-white">
-            To help African organizations adopt AI, develop future-ready talent,
-            and implement technology solutions that drive growth, efficiency,
-            and lasting innovation.
+            To help African organisations and builders adopt AI, develop talent
+            ready for the future, build ventures and implement technology
+            solutions that respond to real needs and support sustainable growth.
           </h3>
         </div>
       </div>

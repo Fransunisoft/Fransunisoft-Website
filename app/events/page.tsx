@@ -8,16 +8,14 @@ export default function EventsPage() {
       <HeroSection
         title={
           <>
-            Where Ideas Meet
+            Bringing Organisations,
             <br />
-            Execution. Where
+            Builders and Ideas
             <br />
-            Organizations Meet
-            <br />
-            Builders.
+            Together.
           </>
         }
-        description="FSX Events is the activation and program delivery arm of Fransunisoft - designing and running the innovation summits, challenge programs, demo days, and ecosystem events that connect Africa's most important organizations with its best builders."
+        description="FSX Events designs and delivers innovation programmes and events that connect organisations, builders, founders and ecosystem partners. Activities may include summits, challenge programmes, workshops, demo days and stakeholder convenings."
         image={{
           src: "/events-hero.webp",
           alt: "FSX Events innovation ecosystem gathering",

@@ -8,15 +8,15 @@ export const navLinks: NavigationItem[] = [
   {
     name: "FSX Ecosystem",
     dropdown: [
-      { name: "FSX Consulting -- AI Strategy & Advisory", href: "/consulting" },
-      { name: "FSX Academy -- AI Workforce Development", href: "/academy" },
-      { name: "FSX Labs - AI Products & Venture Studio", href: "/labs" },
-      { name: "FSX Tech - Implementation & Infrastructure", href: "/Tech" },
-      { name: "FSX Events - Innovation Programs", href: "/events" },
-      { name: "FSX Connect - Network & Partnerships", href: "/connect" },
+      { name: "FSX Consulting, AI Strategy & Advisory", href: "/consulting" },
+      { name: "FSX Academy, AI Workforce Development", href: "/academy" },
+      { name: "FSX Labs, AI Products & Venture Studio", href: "/labs" },
+      { name: "FSX Tech, Implementation & Infrastructure", href: "/Tech" },
+      { name: "FSX Events, Innovation Programs", href: "/events" },
+      { name: "FSX Connect, Network & Partnerships", href: "/connect" },
     ],
   },
-  { name: "Root Builders", href: "/rootbuilders" },
+  { name: "RootBuilders", href: "/rootbuilders" },
   { name: "Claude Accelerator", href: "/claude-accelerator" },
   { name: "Contact", href: "/#contact" },
 ];

@@ -20,15 +20,14 @@ export default function TrustedPartners() {
     <div className="section-layout">
       <div className="flex items-center gap-4">
         <p className="font-body whitespace-nowrap text-primary-500">
-          06 - TRUSTED BY
+          06: TRUSTED BY
         </p>
 
         <hr className="h-px flex-1 border-0 bg-neutral-border" />
       </div>
       <div>
         <h2 className="text-left mb-6 lg:mb-10">
-          Organizations That Have Worked, <br />
-          With Us
+          Organisations and Ecosystem Partners
         </h2>
         <div className="partners-marquee mt-5 overflow-hidden">
           <div className="partners-marquee-track flex w-max">

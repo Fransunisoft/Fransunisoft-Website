@@ -19,7 +19,7 @@ export default function AcademyCapabilitySection() {
 
           <div className=" lg:pt-5">
             <p className="font-heading text-lg font-bold! leading-6 text-accent-400">
-              For Organizations
+              For Organisations
             </p>
             <div className="mt-4 space-y-7">
               {academyHighlights.map((highlight) => (
@@ -45,9 +45,10 @@ export default function AcademyCapabilitySection() {
               Learn. Build. Deploy. Own.
             </h4>
             <p className="mt-4 max-w-2xl text-base leading-7 text-white/75">
-              FSX Academy gives individual builders the skills, experience, and
-              ecosystem connections needed to build AI-powered solutions - and
-              the opportunity to earn equity in the ventures they help create
+              FSX Academy supports individual builders with learning, practical
+              projects and opportunities to connect with the wider ecosystem.
+              Any venture participation or equity opportunity is considered
+              separately and is not guaranteed by programme participation.
             </p>
           </div>
           <div className="overflow-hidden rounded-[24px]">

@@ -8,13 +8,13 @@ export default function ConnectPage() {
       <HeroSection
         title={
           <>
-            The <span className="font-bold text-primary font-semibold! text-3xl! sm:text-5xl!">Network</span> That
-                        Makes <span className="text-primary font-semibold! text-3xl! sm:text-5xl!">Transformation</span>
+            The <span className="font-bold text-primary font-semibold! text-3xl! sm:text-5xl!">People</span> and
+                        Partnerships Behind <span className="text-primary font-semibold! text-3xl! sm:text-5xl!">Practical</span>
             <br />
-            Possible.
+            Transformation.
           </>
         }
-        description="FSX Connect is the ecosystem layer that connects the entire Fransunisoft network - bringing mentors, investors, institutional partners, and domain experts together in service of every organization, founder, and builder we work with."
+        description="FSX Connect brings together mentors, advisers, institutional partners, investors and domain experts who can contribute to programmes, ventures and organisations across the Fransunisoft ecosystem."
         image={{
           src: "/connect-hero.webp",
           alt: "FSX Connect professional network in a modern office",
@@ -37,7 +37,7 @@ export default function ConnectPage() {
       <div className="section-layout">
         <div className="flex items-center gap-4 ">
           <p className=" uppercase whitespace-nowrap text-primary-600">
-            01-Who we serve
+            01: Who We Serve
           </p>
           <div className="h-px flex-1 bg-neutral-card-border" />
         </div>

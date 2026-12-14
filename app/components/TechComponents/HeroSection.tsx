@@ -10,8 +10,7 @@ export default function LabsHero() {
 
         </>
       }
-      description="FSX Tech is the engineering and implementation arm of Fransunisoft — ensuring every product, system, and AI solution we build is stable, secure, performant, and ready to scale in the African market.
-"
+      description="FSX Tech is Fransunisoft's engineering and implementation unit. It supports the design, integration and maintenance of digital systems and infrastructure, with attention to reliability, security, performance and the needs of the operating environment."
       image={{
         src: "/fsxtechPhoto.webp",
         alt: "FSX Consulting AI strategy advisory meeting",
